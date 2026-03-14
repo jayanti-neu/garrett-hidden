@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "name": "Kempton Ghost Town",
+    "category": "ghost",
+    "lat": 39.333,
+    "lng": -79.37,
+    "proximityRadius": 300,
+    "hiddenScore": 5,
+    "isFeatured": false,
+    "tagline": "A coal company town that died at midnight, April 15, 1950.",
+    "story": "You are standing where an entire world once existed. Kempton was a company town — built, owned, and finally erased by the Consolidation Coal Company. At its peak, over 500 people lived here: miners, families, a doctor, a preacher. The company owned every building, every lot, every scrap of land. Miners were paid in scrip — tin coins stamped with a K, called 'chinky tink' — redeemable only at the company store. When the coal ran out, the company didn't just leave. They bulldozed it.",
+    "audioFile": "/audio/001-kempton-ghost-town.mp3",
+    "seasonalNote": "Best visited October–November when leaves are down and structures are visible through the trees.",
+    "whatToLookFor": "The crumbling red brick of the Buxton & Landstreet company store visible through the brush on the WV side of the border. Look for the 1910 concrete boundary marker on the south bank of the stream.",
+    "humanStory": "At midnight on April 15, 1950, the last shift ended. Company scrip was collected and thrown down the 480-foot mineshaft. Black earth was bulldozed over the opening.",
+    "openMystery": "No one has documented exactly how many miners were employed on that final night. The town payroll records were never recovered.",
+    "practicalInfo": {
+      "parking": "Small pulloff on Kempton Rd near the WV border",
+      "accessibility": "Roadside — no trail required",
+      "cellSignal": "Very poor. Download offline content before visiting.",
+      "bestTimeOfDay": "Morning light hits the ruins from the east",
+      "warnings": "Some ruins are on private property across the WV border. Stay on the Maryland side."
+    },
+    "tags": ["coal", "company town", "border marker", "ruins", "1950"],
+    "coords": "39.333°N, 79.370°W",
+    "nearbyIds": [2, 3]
+  },
+  {
+    "id": 2,
+    "name": "Cranesville Sub-Arctic Swamp",
+    "category": "nature",
+    "lat": 39.363,
+    "lng": -79.478,
+    "proximityRadius": 500,
+    "hiddenScore": 4,
+    "isFeatured": false,
+    "tagline": "A piece of Canada that never left Maryland after the last ice age.",
+    "story": "You are standing in a climatic anomaly. Cranesville Swamp sits in a frost pocket — cold air drains into this bowl and stays. The result is a microclimate so cold that plants normally found in Canada grow here: tamarack trees, sundews, bog rosemary. The Nature Conservancy calls it one of the most ecologically significant natural areas in the mid-Atlantic. It survived the last ice age. It survived the logging era. It survives today because the ground is too wet and cold to be useful for anything else.",
+    "audioFile": "/audio/002-cranesville-swamp.mp3",
+    "seasonalNote": "Peak tamarack color in late October — needles turn gold before dropping. Carnivorous plants active May–September.",
+    "whatToLookFor": "The tamarack trees — they look like dead evergreens but they're deciduous conifers. The only ones in Maryland. Look for sundew plants on the sphagnum moss mats along the boardwalk.",
+    "humanStory": "The Nature Conservancy purchased this land in 1960 after local naturalists spent years documenting its rare species. It was one of TNC's earliest Mid-Atlantic acquisitions.",
+    "openMystery": "Scientists still debate exactly why this frost pocket is so dramatically colder than surrounding areas. The temperature differential can exceed 20°F on a still night.",
+    "practicalInfo": {
+      "parking": "Small gravel lot on Cranesville Road",
+      "accessibility": "Boardwalk trail — mostly flat, some uneven sections",
+      "cellSignal": "None. Download offline content before visiting.",
+      "bestTimeOfDay": "Early morning for mist and bird activity",
+      "warnings": "Stay on the boardwalk. The sphagnum moss mats look solid but will swallow a boot."
+    },
+    "tags": [
+      "swamp",
+      "bog",
+      "tamarack",
+      "carnivorous plants",
+      "nature conservancy",
+      "ice age"
+    ],
+    "coords": "39.363°N, 79.478°W",
+    "nearbyIds": [1, 3]
+  },
+  {
+    "id": 3,
+    "name": "Muddy Creek Falls",
+    "category": "water",
+    "lat": 39.508,
+    "lng": -79.478,
+    "proximityRadius": 400,
+    "hiddenScore": 3,
+    "isFeatured": false,
+    "tagline": "Maryland's highest free-falling waterfall, hidden in a gorge most people drive past.",
+    "story": "You are above Maryland's tallest waterfall and almost no one from outside the county knows it exists. Muddy Creek Falls drops 53 feet into a sandstone gorge inside Swallow Falls State Park. The falls are free-falling — the water leaves the rock face and drops clean. The gorge below stays cold enough in summer that it feels like a different season. Old-growth hemlocks, some over 300 years old, line the canyon walls. This is what the entire region looked like before the logging companies arrived.",
+    "audioFile": "/audio/003-muddy-creek-falls.mp3",
+    "seasonalNote": "Spring snowmelt creates maximum flow March–April. Summer is crowded. Come at dawn or after 5pm.",
+    "whatToLookFor": "The old-growth hemlocks — look for the scale. Some are 4 feet in diameter. The sandstone gorge walls have horizontal layering from ancient lake sediments. In winter, ice formations build on the falls face.",
+    "humanStory": "Henry Ford, Thomas Edison, and Harvey Firestone camped at Swallow Falls in 1918 and 1921. Ford reportedly called it one of the most beautiful places he had ever seen.",
+    "openMystery": "A second, smaller waterfall exists upstream that appears on no official maps. Local hikers know it but there is no marked trail to it.",
+    "practicalInfo": {
+      "parking": "Swallow Falls State Park lot — $3 fee on weekends",
+      "accessibility": "Moderate trail, some rocky sections near the falls overlook",
+      "cellSignal": "Poor but not zero",
+      "bestTimeOfDay": "Early morning light enters the gorge from the east",
+      "warnings": "Do not climb down into the gorge. The sandstone is slick and the drop is fatal."
+    },
+    "tags": [
+      "waterfall",
+      "old growth",
+      "hemlock",
+      "state park",
+      "gorge",
+      "henry ford"
+    ],
+    "coords": "39.508°N, 79.478°W",
+    "nearbyIds": [1, 2]
+  }
+]
