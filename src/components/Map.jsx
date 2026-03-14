@@ -1,7 +1,14 @@
-import { MapContainer, TileLayer, useMap } from "react-leaflet";
+import { MapContainer, TileLayer, CircleMarker, Tooltip } from "react-leaflet";
+import locations from "../data/locations.json";
+import categories from "../data/categories.json";
 
 const GARRETT_CENTER = [39.5, -79.3];
 const DEFAULT_ZOOM = 11;
+
+function getCategoryColor(categoryId) {
+  const cat = categories.find((c) => c.id === categoryId);
+  return cat?.color ?? "#ffffff";
+}
 
 export default function Map() {
   return (
@@ -15,6 +22,22 @@ export default function Map() {
         url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         attribution='&copy; <a href="https://openstreetmap.org">OpenStreetMap</a>'
       />
+      {locations.map((loc) => (
+        <CircleMarker
+          key={loc.id}
+          center={[loc.lat, loc.lng]}
+          radius={8}
+          pathOptions={{
+            color: getCategoryColor(loc.category),
+            fillColor: getCategoryColor(loc.category),
+            fillOpacity: 0.9,
+          }}
+        >
+          <Tooltip direction="top" offset={[0, -10]}>
+            {loc.name}
+          </Tooltip>
+        </CircleMarker>
+      ))}
     </MapContainer>
   );
 }
