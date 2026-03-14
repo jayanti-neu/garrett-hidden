@@ -1,0 +1,51 @@
+[
+  {
+    "id": "ghost",
+    "label": "Ghost Towns",
+    "emoji": "👻",
+    "color": "#a855f7",
+    "proximityRadius": 300
+  },
+  {
+    "id": "water",
+    "label": "Swimming Holes",
+    "emoji": "💧",
+    "color": "#3b82f6",
+    "proximityRadius": 400
+  },
+  {
+    "id": "nature",
+    "label": "Nature & Swamps",
+    "emoji": "🌿",
+    "color": "#22c55e",
+    "proximityRadius": 500
+  },
+  {
+    "id": "history",
+    "label": "Civil War & History",
+    "emoji": "⚔️",
+    "color": "#f59e0b",
+    "proximityRadius": 500
+  },
+  {
+    "id": "forage",
+    "label": "Foraging",
+    "emoji": "🍄",
+    "color": "#84cc16",
+    "proximityRadius": 200
+  },
+  {
+    "id": "scenic",
+    "label": "Scenic Overlooks",
+    "emoji": "🏔️",
+    "color": "#06b6d4",
+    "proximityRadius": 800
+  },
+  {
+    "id": "legend",
+    "label": "Local Legends",
+    "emoji": "🔥",
+    "color": "#ef4444",
+    "proximityRadius": 500
+  }
+]
