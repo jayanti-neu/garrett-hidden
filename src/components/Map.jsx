@@ -1,6 +1,7 @@
 import { MapContainer, TileLayer, CircleMarker, Tooltip } from "react-leaflet";
 import locations from "../data/locations.json";
 import categories from "../data/categories.json";
+import useGeolocation from "../hooks/useGeolocation";
 
 const GARRETT_CENTER = [39.5, -79.3];
 const DEFAULT_ZOOM = 11;
@@ -11,6 +12,8 @@ function getCategoryColor(categoryId) {
 }
 
 export default function Map() {
+  const { position, status } = useGeolocation();
+
   return (
     <MapContainer
       center={GARRETT_CENTER}
@@ -38,6 +41,21 @@ export default function Map() {
           </Tooltip>
         </CircleMarker>
       ))}
+      {position && (
+        <CircleMarker
+          center={[position.lat, position.lng]}
+          radius={10}
+          pathOptions={{
+            color: "#3b82f6",
+            fillColor: "#3b82f6",
+            fillOpacity: 1,
+          }}
+        >
+          <Tooltip permanent direction="top" offset={[0, -10]}>
+            You
+          </Tooltip>
+        </CircleMarker>
+      )}
     </MapContainer>
   );
 }
