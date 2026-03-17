@@ -1,5 +1,6 @@
 import Map from "./components/Map";
 import GpsStatus from "./components/GpsStatus";
+import ProximityAlert from "./components/ProximityAlert";
 import useGeolocation from "./hooks/useGeolocation";
 import useProximity from "./hooks/useProximity";
 import locations from "./data/locations.json";
@@ -17,23 +18,12 @@ export default function App() {
       {nearby.length > 0 && (
         <div className="absolute bottom-4 left-4 right-4 z-[1000] flex flex-col gap-2">
           {nearby.map((loc) => (
-            <div
+            <ProximityAlert
               key={loc.id}
-              className="bg-zinc-800 text-white rounded-xl p-4 flex justify-between items-center"
-            >
-              <div>
-                <p className="font-bold">{loc.name}</p>
-                <p className="text-xs text-zinc-400">
-                  {Math.round(loc.distance)}m away
-                </p>
-              </div>
-              <button
-                onClick={() => dismiss(loc.id)}
-                className="text-zinc-400 text-sm"
-              >
-                Dismiss
-              </button>
-            </div>
+              location={loc}
+              onExplore={() => console.log("explore", loc.id)}
+              onDismiss={() => dismiss(loc.id)}
+            />
           ))}
         </div>
       )}
