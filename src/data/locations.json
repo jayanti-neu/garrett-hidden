@@ -93,5 +93,32 @@
     ],
     "coords": "39.508°N, 79.478°W",
     "nearbyIds": [1, 2]
+  },
+  {
+    "id": 99,
+    "name": "TEST LOCATION",
+    "category": "ghost",
+    "lat": 39.2925,
+    "lng": -79.3459,
+    "proximityRadius": 500,
+    "hiddenScore": 1,
+    "isFeatured": false,
+    "tagline": "This is a test location right next to you.",
+    "story": "You are standing in a test. This location exists only to verify that proximity alerts, the detail page, and all related UI are working correctly before we remove it.",
+    "audioFile": null,
+    "seasonalNote": "Test only.",
+    "whatToLookFor": "A working app.",
+    "humanStory": "A developer needed to test their code.",
+    "openMystery": "Will it work?",
+    "practicalInfo": {
+      "parking": "Right here",
+      "accessibility": "You're already here",
+      "cellSignal": "Hopefully good",
+      "bestTimeOfDay": "Now",
+      "warnings": "Delete this location when done testing."
+    },
+    "tags": ["test", "delete me"],
+    "coords": "39.2925°N, 79.3459°W",
+    "nearbyIds": [1, 2]
   }
 ]
